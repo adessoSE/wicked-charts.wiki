@@ -1,4 +1,3 @@
-# Basic Chart Types
 Supported by: 
 * wicked-charts-wicket14
 * wicked-charts-wicket15
