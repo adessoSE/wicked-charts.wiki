@@ -8,10 +8,9 @@ Supported by:
 
 Highcharts and thus Wicked Charts support a set of different chart types that are listed in the SeriesType enumeration. Basic chart types only need the file highcharts.js to work properly while advanced charts additionally need the file highcharts_more.js to work.
 
-For an example of how to create a basic charts with Wicket and JSF please consult the Started? page.
+For an example of how to create a basic charts with Wicket and JSF please consult the [Getting Started](Getting Started) page.
 
 The basic chart types are:
-
 * area charts
 * area spline charts
 * column charts
