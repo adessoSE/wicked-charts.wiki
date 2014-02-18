@@ -30,19 +30,18 @@ options.setChartOptions(new ChartOptions()
 Defining the chart type for each series
 If you have more than one series in a chart that are supposed to be of a different type, you can set the type for each Series separately:
 
-options.addSeries(new SimpleSeries()
-  .setType(SeriesType.AREA)
-  .setData(1,2,3));
+`options.addSeries(new SimpleSeries()`
+  `.setType(SeriesType.AREA)`
+  `.setData(1,2,3));`
 
-options.addSeries(new SimpleSeries()
-  .setType(SeriesType.LINE)
-  .setData(1,2,3));
+`options.addSeries(new SimpleSeries()`
+  `.setType(SeriesType.LINE)`
+  `.setData(1,2,3));`
 # Using Wicket
 You have nothing to care about, since the Wicket components take care of loading the correct javascript files needed for the chart types.
 
 # Using JSF
 You have to include the following javascript files manually into your page:
-
-current version of jQuery
-http://code.highcharts.com/highcharts.js
-http://code.highcharts.com/modules/exporting.js (if you have added enabled ExportingOptions to your chart)
+* current version of jQuery
+* http://code.highcharts.com/highcharts.js
+* http://code.highcharts.com/modules/exporting.js (if you have added enabled ExportingOptions to your chart)
