@@ -3,6 +3,7 @@ Supported by:
 * wicked-charts-wicket15
 * wicked-charts-wicket6
 * wicked-charts-jsf21
+
 ***
 
 Highcharts and thus Wicked Charts support a set of different chart types that are listed in the SeriesType enumeration. Basic chart types only need the file highcharts.js to work properly while advanced charts additionally need the file highcharts_more.js to work.
