@@ -22,13 +22,13 @@ The basic chart types are:
 * any combination of the above (see example "Column, line and pie" in the Showcase
 All chart types and the java code needed to create them can be viewed online in the Showcase.
 
-# Defining the chart type globally
+## Defining the chart type globally
 If you want all series within your chart to have the same chart type, you can define the type in the ChartOptions of a chart:
 ```java
 options.setChartOptions(new ChartOptions()
   .setType(SeriesType.AREA));
 ```
-# Defining the chart type for each series
+## Defining the chart type for each series
 If you have more than one series in a chart that are supposed to be of a different type, you can set the type for each Series separately:
 
 ```java
@@ -41,10 +41,10 @@ options.addSeries(new SimpleSeries()
   .setData(1,2,3));
 ```
 
-# Using Wicket
+## Using Wicket
 You have nothing to care about, since the Wicket components take care of loading the correct javascript files needed for the chart types.
 
-# Using JSF
+## Using JSF
 You have to include the following javascript files manually into your page:
 * current version of jQuery
 * http://code.highcharts.com/highcharts.js
