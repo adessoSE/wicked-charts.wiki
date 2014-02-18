@@ -24,19 +24,23 @@ All chart types and the java code needed to create them can be viewed online in 
 
 # Defining the chart type globally
 If you want all series within your chart to have the same chart type, you can define the type in the ChartOptions of a chart:
-
+```java
 options.setChartOptions(new ChartOptions()
   .setType(SeriesType.AREA));
-Defining the chart type for each series
+```
+# Defining the chart type for each series
 If you have more than one series in a chart that are supposed to be of a different type, you can set the type for each Series separately:
 
-`options.addSeries(new SimpleSeries()`
-  `.setType(SeriesType.AREA)`
-  `.setData(1,2,3));`
+```java
+options.addSeries(new SimpleSeries()
+  .setType(SeriesType.AREA)
+  .setData(1,2,3));
 
-`options.addSeries(new SimpleSeries()`
-  `.setType(SeriesType.LINE)`
-  `.setData(1,2,3));`
+options.addSeries(new SimpleSeries()
+  .setType(SeriesType.LINE)
+  .setData(1,2,3));
+```
+
 # Using Wicket
 You have nothing to care about, since the Wicket components take care of loading the correct javascript files needed for the chart types.
 
