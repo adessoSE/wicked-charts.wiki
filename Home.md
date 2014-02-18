@@ -1,6 +1,6 @@
  * [Changelog & Release Notes](Changelog)
  * [Getting Started](Getting Started)
- * [Features Guide](Features Guide)
+ * Features Guide
    * [Basic Chart Types](Basic Chart Types)
    * [Advanced Chart Types](Advanced Chart Types)
    * [Drilldown](Drilldown)
