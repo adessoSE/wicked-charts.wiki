@@ -20,6 +20,7 @@ The basic chart types are:
 * scatter charts
 * spline charts
 * any combination of the above (see example "Column, line and pie" in the Showcase
+
 All chart types and the java code needed to create them can be viewed online in the Showcase.
 
 ## Defining the chart type globally
