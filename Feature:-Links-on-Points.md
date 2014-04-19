@@ -12,6 +12,6 @@ You can redirect the user to a different URL when she clicks on a point in a ser
 options.addSeries(new PointSeries()
   .setData(new Point(1,2)
     .setEvents(new Events()
-      .setClick(new RedirectFunction("http://wicked-charts.googlecode.com"))));
+      .setClick(new RedirectFunction("https://github.com/thombergs/wicked-charts"))));
 
 ```
