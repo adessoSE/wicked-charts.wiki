@@ -58,7 +58,7 @@ Options options = new Options();
 ```
 
 # Adding a Chart to your Wicket Page
-First, add the dependency to the current version of **[wicked-charts-wicket6](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicked-charts-wicket6%22)**, **[wicket-charts-wicket15](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicket-charts-wicket15%22)** or **[wicked-charts-wicket14](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicket-charts-wicket14%22)** to your classpath, depending on which version of Wicket you are using.
+First, add the dependency to the current version of **[wicked-charts-wicket6](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicked-charts-wicket6%22)**, **[wicked-charts-wicket15](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicked-charts-wicket15%22)** or **[wicked-charts-wicket14](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicked-charts-wicket14%22)** to your classpath, depending on which version of Wicket you are using.
 
 To add a chart to a page in a Wicket application, you need to add a div component to your HTML page, like this:
 
