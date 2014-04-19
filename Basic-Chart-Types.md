@@ -45,7 +45,7 @@ options.addSeries(new SimpleSeries()
 ```
 
 # Using Wicket
-You have nothing to care about other that adding your [Options](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/highcharts/options/Options.html) object to the [Chart](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/wicket6/highcharts/Chart.html) component as described on the [Getting Started] page. The Wicket components take care of loading the correct javascript files needed for the chart types.
+You have nothing to care about other that adding your [Options](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/highcharts/options/Options.html) object to the [Chart](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/wicket6/highcharts/Chart.html) component as described on the [Getting Started](Getting Started) page. The Wicket components take care of loading the correct javascript files needed for the chart types.
 
 # Using JSF
 You have to include the following javascript files manually into your page:
