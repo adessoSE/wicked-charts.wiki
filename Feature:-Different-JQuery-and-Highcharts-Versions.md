@@ -8,7 +8,7 @@ Supported by:
 
 Sometimes it may be necessary to override the javascript depencencies that come with the Wicked Charts components, because you already have a different version of highcharts or jQuery in your project.
 
-== Using Wicket ==
+# Using Wicket
 The Wicket components manage their javascript dependencies themselves. If you need to change one of the dependencies, simply call one of the setter methods on [JavaScriptResourceRegistry](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/wicket6/JavaScriptResourceRegistry.html). This should be done once per application start, for example in the init method of your Wicket application class:
 
 ```java
@@ -18,5 +18,5 @@ JavaScriptResourceRegistry.getInstance().setHighchartsMoreReference(...);
 JavaScriptResourceRegistry.getInstance().setJQueryReference(...);
 ```
 
-== Using JSF ==
+# Using JSF
 Using JSF, you have to manually include the javascript dependencies in your HTML anyway, so it's your choice which javascript files to include.
