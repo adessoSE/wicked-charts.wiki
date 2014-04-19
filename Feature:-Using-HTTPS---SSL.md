@@ -9,4 +9,4 @@ Supported by:
 # Using Wicket
 The Wicket components of Wicked Charts by default load the jQuery and Highcharts javascript files from the web which causes problems if you want to access your application via HTTPS/SSL, since the javascript files will then be loaded from a different source.
 
-To solve this problem, you have to download the javascript files yourself and provide them to the [JavaScriptResourceRegistry](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/wicket6/JavaScriptResourceRegistry.html) class as described [here](Feature:Different JQuery and Highcharts Versions)
+To solve this problem, you have to download the javascript files yourself and provide them to the [JavaScriptResourceRegistry](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/wicket6/JavaScriptResourceRegistry.html) class as described [here](Feature:Different JQuery and Highcharts Versions).
