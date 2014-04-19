@@ -24,4 +24,4 @@ You have to include the following javascript files manually into your page:
  * current version of jQuery
  * http://code.highcharts.com/highcharts.js
  * http://code.highcharts.com/highcharts-more.js
- * http://code.highcharts.com/modules/exporting.js (if you have added [ExportingOptions](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/highcharts/options/ExportingOptions.html) to your chart.
+ * http://code.highcharts.com/modules/exporting.js (if you have added [ExportingOptions](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/highcharts/options/ExportingOptions.html)) to your chart.
