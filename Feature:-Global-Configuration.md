@@ -8,7 +8,7 @@ Supported by:
 Global configuration is a feature of [Highcharts](www.highcharts.com) to define configration parameters globally for all charts on a page. 
 
 # Using Wicket 
-Simply add a [Global](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/highcharts/options/Global.html) configuration to a chart. The Wicket component will automatically call the required javascript to tell Highcharts to use the global configuration.
+Simply add a [Global](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/highcharts/options/Global.html) configuration toyour chart Options. The Wicket component will automatically call the required javascript to tell Highcharts to use the global configuration.
 
 ```java
 options.setGlobal(new Global()
