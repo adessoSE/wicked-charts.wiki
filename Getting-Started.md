@@ -11,7 +11,7 @@ For details on the effects of each option, please refer to the [Highcharts API r
 
 The following example creates a line chart displaying the months from January to December on the X-Axis and the average temperature in this month that has been measured in Tokyo and New York.
 
-`java
+```java
 Options options = new Options();
 
     options
@@ -55,7 +55,7 @@ Options options = new Options();
                 Arrays
                     .asList(new Number[] { -0.2, 0.8, 5.7, 11.3, 17.0, 22.0,
                         24.8, 24.1, 20.1, 14.1, 8.6, 2.5 })));
-`
+```
 
 Adding a Chart to your Wicket Page
 First, add the dependency to the current version of wicked-charts-wicket6, wicked-charts-wicket15 or wicked-charts-wicket14 to your classpath, depending on which version of Wicket you are using.
