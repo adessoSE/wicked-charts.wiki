@@ -58,7 +58,7 @@ Options options = new Options();
 ```
 
 # Adding a Chart to your Wicket Page
-First, add the dependency to the current version of **wicked-charts-wicket6**, **wicked-charts-wicket15** or **wicked-charts-wicket14** to your classpath, depending on which version of Wicket you are using.
+First, add the dependency to the current version of **[wicked-charts-wicket6](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicked-charts-wicket6%22)**, **[wicket-charts-wicket15](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicket-charts-wicket15%22)** or **[wicked-charts-wicket14](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicket-charts-wicket14%22)** to your classpath, depending on which version of Wicket you are using.
 
 To add a chart to a page in a Wicket application, you need to add a div component to your HTML page, like this:
 
@@ -76,7 +76,7 @@ add(new Chart("chart", options));
 ```
 
 # Adding a Chart to your JSF Page
-First, add the dependency to the current version of **wicked-charts-jsf21** to your classpath.
+First, add the dependency to the current version of **[wicked-charts-jsf21](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicked-charts-jsf21%22)** to your classpath.
 
 The following example shows some variations of how you can add a chart to your JSF page. For a description of all properties of the <wc:chart/>-component, see the setter methods of the [UIChart](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/jsf21/UIChart.html) class.
 
