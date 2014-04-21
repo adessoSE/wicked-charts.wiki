@@ -8,7 +8,7 @@ See [here](https://github.com/thombergs/wicked-charts/wiki/Feature:-Different-JQ
 See the java class [NullColor](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/highcharts/options/color/NullColor.html).
 
 ### What browsers are supported by Wicked Charts?
-Since Wicked Charts delegates the task of rendering the charts to Highcharts, Wicked Charts supports the same browsers as Highcharts. See the <a href="http://www.highcharts.com/documentation/compatibility>Highcharts compatibility tables</a>.
+Since Wicked Charts delegates the task of rendering the charts to Highcharts, Wicked Charts supports the same browsers as Highcharts. See the [Highcharts compatibility tables](http://www.highcharts.com/documentation/compatibility).
 
 == Why doesn't the showcase work with IE? ==
 The showcase relies on some Jquery-UI & CSS magic that apparently does not work in IE. Use the following link instead for a simpler showcase that works in IE: http://wicked-charts.appspot.com/simple
