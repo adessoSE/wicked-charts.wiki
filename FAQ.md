@@ -2,13 +2,13 @@
 The Highcharts JS library is not shipped with wicked-charts. wicked-charts simply references the publicly available JS library from highcharts.com. If you want to use wicked-charts for commercial projects, consult [http://shop.highsoft.com/highcharts.html](http://shop.highsoft.com/highcharts.html) and buy a license.
 
 ### The javascript files for the JQuery and Highcharts library are loaded from the web by default. How can I use my own versions of these javascript files?
-See [here](https://github.com/thombergs/wicked-charts/wiki/Feature:-Different-JQuery-and-Highcharts-Versions)
+See [here](https://github.com/thombergs/wicked-charts/wiki/Feature:-Different-JQuery-and-Highcharts-Versions).
 
-==How can I set a Color explicitly to (javascript) null?==
-See java class <a href="http://wicked-charts.googlecode.com/svn/trunk/wicked-charts-parent/apidocs/com/googlecode/wickedcharts/highcharts/options/color/NullColor.html">NullColor</a>.
+### How can I set a Color explicitly to (javascript) null?
+See the java class [NullColor](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/highcharts/options/color/NullColor.html).
 
-== What browsers are supported by wicked-charts? ==
-Since wicked-charts delegates the task of rendering the charts to Highcharts, wicked-charts supports the same browsers as Highcharts. See the <a href="http://www.highcharts.com/documentation/compatibility>Highcharts compatibility tables</a>.
+### What browsers are supported by Wicked Charts?
+Since Wicked Charts delegates the task of rendering the charts to Highcharts, Wicked Charts supports the same browsers as Highcharts. See the <a href="http://www.highcharts.com/documentation/compatibility>Highcharts compatibility tables</a>.
 
 == Why doesn't the showcase work with IE? ==
 The showcase relies on some Jquery-UI & CSS magic that apparently does not work in IE. Use the following link instead for a simpler showcase that works in IE: http://wicked-charts.appspot.com/simple
