@@ -8,6 +8,7 @@ Supported by:
 
 Wicked Charts provides an API for localizing certain elements of your charts. The class to use for this is [LanguageOptions](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/highcharts/options/LanguageOptions.html). To localize a chart you currently have to create a [Theme](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/highcharts/theme/Theme.html) and add your LanguageOptions via setLang(). 
 
+# Specify localized Strings in Java code
 Example Code to create a Theme with LanguageOptions:
 
 ```java
@@ -21,3 +22,4 @@ theme.setLang(lang);
 ```
 
 Then simply add the Theme to your chart as described [here](Using Themes)
+
