@@ -23,7 +23,7 @@ chartOptions
 
 ```
 
-== AJAX with Wicket 6.x ==
+# AJAX with Wicket 6.x 
 Using Wicket 6, you can also access the Wicket AjaxRequestTarget on the server side to implement partial page updates. You simply have to cast the SelectionEvent to [WicketSelectionEvent](http://thombergs.github.io/wicked-charts/apidocs/com/googlecode/wickedcharts/wicket6/highcharts/features/selection/WicketSelectionEvent.html) as follows:
 
 ```java
