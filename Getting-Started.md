@@ -106,4 +106,4 @@ you have to add the following to your faces-config.xml:
   </component>
 ```
 
-Thanks to https://github.com/frunk for this tip.
+Thanks to @frunk for this tip.
