@@ -93,3 +93,17 @@ The Java class behind "myBean" must provide the Options object you want to have 
     </body>
 </html>
 ```
+
+**Note for users of JSF 2.2:** if you stumble upon an exception like this:
+```
+javax.faces.FacesException: Expression Error: Named Object com.googlecode.wickedcharts.Chart not found.
+```
+you have to add the following to your faces-config.xml:
+```xml
+<component>
+      <component-type>com.googlecode.wickedcharts.Chart</component-type>
+      <component-class>com.googlecode.wickedcharts.jsf21.UIChart</component-class>
+  </component>
+```
+
+Thanks to https://github.com/frunk for this tip.
