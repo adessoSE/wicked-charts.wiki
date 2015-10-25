@@ -106,4 +106,4 @@ you have to add the following to your faces-config.xml:
   </component>
 ```
 
-Thanks to @frunk for this tip.
+Reported by frunk: https://github.com/thombergs/wicked-charts/issues/55.
