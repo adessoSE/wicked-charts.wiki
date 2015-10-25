@@ -94,7 +94,8 @@ The Java class behind "myBean" must provide the Options object you want to have 
 </html>
 ```
 
-**Note for users of JSF 2.2:** if you stumble upon an exception like this:
+## Note for users of JSF 2.2:
+If you stumble upon an exception like this:
 ```
 javax.faces.FacesException: Expression Error: Named Object com.googlecode.wickedcharts.Chart not found.
 ```
