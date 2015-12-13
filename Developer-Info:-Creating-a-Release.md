@@ -13,5 +13,5 @@ Create a settings.xml with your sonatype username and password (see article in l
 
 Run **mvn clean deploy -Dgpg.passphrase=YOUR_GPG_PASSPHRASE -s settings.xml -DperformRelease=true** to deploy the artifacts to a staging repository on sonatype nexus.
 
-Go to Staging Repository view on https://oss.sonatype.org and close the repository. Once it is closed, release it.
+Go to Staging Repository view on https://oss.sonatype.org and close the repository after checking that all artifacts are there. Once it is closed, release it.
 
