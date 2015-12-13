@@ -7,3 +7,9 @@ In main folder run the following commands:
 
 Check in everything.
 
+Follow instructions at http://wickedsource.org/2013/09/23/releasing-your-project-to-maven-central-guide/ to create a keypair.
+
+Create a settings.xml with your sonatype username and password (see article in link above).
+
+Run **mvn clean deploy -Dgpg.passphrase=YOUR_GPG_PASSPHRASE -s settings.xml** to deploy the artifacts to a staging repository on sonatype nexus.
+
