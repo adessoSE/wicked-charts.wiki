@@ -1,3 +1,24 @@
+# wicked-charts 2.0.0 (2015-12-14)
+* issue 59: Add support for Wicket 7 (thanks to [Martin Grigorov](https://github.com/martin-g) for the contribution)
+* issue 42: Axis miss the minTickInterval attribute
+* issue 41: JavaScriptParameters don't parse escaped double quotes
+* issue 37: Theme element in highchart API (thanks to [jpimag](https://github.com/jpimag) for the contribution)
+* issue 31: Serialize Point.y when null
+* issue 30: TimeZone
+* issue 29: SeriesTypes that contain I does not render on Turkish locale
+* issue 27: Add support for "itemDistance" setting
+* issue 26: Add support for "format" setting
+* issue 25: Add support for tickPositions
+* issue 24: Not valid JSON
+* issue 17: "Print chart" option in context menu is not localized
+* issue 16: Add boxplot chart type (thanks to santoczno for the contribution)
+* issue 13: Add support for staggerLines on Axis Labels 
+* issue 12: Add support for maxStaggerLines
+* issue 40: Add error bars as a SeriesType (also added areasplinerange, errorbar, funnel, heatmap and pyramid)
+* issue 33: Include Highcharts 4.0 features 
+
+
+
 # wicked-charts 1.5.0 (2013-06-12)
  * issue 31: added support for Wicket 1.4 (thanks to Damiano Bolzoni for contributing the code). See the new maven artifact wicked-charts-wicket14.
  * issue 29 / issue 30: fixed a NullPointerException
