@@ -1,11 +1,11 @@
- Wicked Charts
+Wicked Charts
 =============
 Beautiful and interactive javascript charts for Java-based web applications.
 
  * Check out the [Changelog](https://github.com/thombergs/wicked-charts/wiki/Changelog)
  * Check out the [Feature Overview](https://github.com/thombergs/wicked-charts/wiki/Feature-Overview) with coding examples
  * Browse the [Javadoc](http://thombergs.github.io/wicked-charts/apidocs)
- * Browse the [Showcase](http://wicked-charts.appspot.com) to get an impression (use [this link](http://wicked-charts.org/wicked-charts-showcase-wicket6/simple) for a css- and ajax-free version that works better in IE)
+ * Download and run the [Showcase](https://github.com/thombergs/wicked-charts/wiki/Developer-Info:-Starting-the-Showcase-Application) application for your web framework
  * Check out the [FAQ](https://github.com/thombergs/wicked-charts/wiki/FAQ)
  * [Subscribe](http://wicked-charts.2319560.n4.nabble.com/template/NamlServlet.jtp?macro=subscribe&node=1) to the [Mailing List](http://wicked-charts.2319560.n4.nabble.com/)
 
@@ -36,50 +36,60 @@ Maven coordinates
 =================
 Depending on what web framework you use, add one of the following dependencies to your Maven build:
 
-Wcket 6.x
+Wicket 7.x
 ---------
-```xml
+```html
+<dependency>
+  <groupId>com.googlecode.wicked-charts</groupId>
+  <artifactId>wicked-charts-wicket7</artifactId>
+  <version>2.0.0</version>
+</dependency>
+```
+
+Wicket 6.x
+---------
+```html
 <dependency>
   <groupId>com.googlecode.wicked-charts</groupId>
   <artifactId>wicked-charts-wicket6</artifactId>
-  <version>1.5.0</version>
+  <version>2.0.0</version>
 </dependency>
 ```
 Wicket 1.5.x
 ---------
-```xml
+```html
 <dependency>
   <groupId>com.googlecode.wicked-charts</groupId>
   <artifactId>wicked-charts-wicket15</artifactId>
-  <version>1.5.0</version>
+  <version>2.0.0</version>
 </dependency>
 ```
 Wicket 1.4.x
 ---------
-```xml
+```html
 <dependency>
   <groupId>com.googlecode.wicked-charts</groupId>
   <artifactId>wicked-charts-wicket14</artifactId>
-  <version>1.5.0</version>
+  <version>2.0.0</version>
 </dependency>
 ```
 JSF 2.1
 ---------
-```xml
+```html
 <dependency>
   <groupId>com.googlecode.wicked-charts</groupId>
   <artifactId>wicked-charts-jsf21</artifactId>
-  <version>1.5.0</version>
+  <version>2.0.0</version>
 </dependency>
 ```
 
 Java Wrapper
 ------------
 If you want to use the Java abstraction and JSON serializer of the Highcharts options (for example to add Highcharts to an application built with a different web framework than Wicket ot JSF), add the following dependency:
-```xml
+```html
 <dependency>
   <groupId>com.googlecode.wicked-charts</groupId>
   <artifactId>wicked-charts-highcharts</artifactId>
-  <version>1.5.0</version>
+  <version>2.0.0</version>
 </dependency>
 ```
