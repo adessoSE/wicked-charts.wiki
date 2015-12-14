@@ -1,1 +1,13 @@
-To be done
+In the showcase folder you will find a couple example applications. This is how you can start them:
+
+# wicked-charts-showcase-jsf21
+1. Clone this Git repository
+2. Build Maven module wicked-charts-showcase-jsf21
+3. Deploy the war to some Servlet Engine like Jetty or Tomcat
+4. Go to localhost:8080 (or the URL where you deployed the application)
+
+# wicked-charts-wicketXXX
+1. Clone this Git repository
+2. Build Maven module wicked-charts-showcase-wicketXXX
+3. In your IDE, start the Java class "Start.java", which will start up an embedded Jetty server.
+4. Go to localhost:8080
