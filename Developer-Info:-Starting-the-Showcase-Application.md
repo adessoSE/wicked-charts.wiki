@@ -11,3 +11,5 @@ In the showcase folder you will find a couple example applications. This is how 
 2. Build Maven module wicked-charts-showcase-wicketXXX
 3. In your IDE, start the Java class "Start.java", which will start up an embedded Jetty server.
 4. Go to localhost:8080
+
+Note for IntelliJ Idea Users: If you get a `java.io.FileNotFoundException: src/main/webapp` when you run the Start class you may have to change the working directory of your run-configuration to the wicked-charts-showcase-xxx directory.
