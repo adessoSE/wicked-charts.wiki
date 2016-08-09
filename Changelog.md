@@ -1,3 +1,7 @@
+# wicked-charts 2.0.1 (2016-08-09)
+* issue 67: updated dependency to jackson library to version 2.8.1
+* issue 66: removed special treatment of turkish characters, instead rendering enums with english locale into JSON
+
 # wicked-charts 2.0.0 (2015-12-14)
 * issue 59: Add support for Wicket 7 (thanks to [Martin Grigorov](https://github.com/martin-g) for the contribution)
 * issue 42: Axis miss the minTickInterval attribute
