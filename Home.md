@@ -13,7 +13,7 @@ Beautiful and interactive JavaScript charts for Java-based web applications.
 
 What is Wicked Charts?
 ======================
-Wicked Charts is a Java wrapper of the [Chart.js](www.chartjs.org) and [Highcharts](www.highcharts.com) JavaScript libraries. The Chart.js and Highcharts libraries provide eye-pleasing charts using HTML5 (see http://www.highcharts.com/demo and http://www.chartjs.org/samples/latest/). With Wicked Charts, you can configure a chart in Java and display it in any web application based on Apache Wicket* or JSF. Or you can use the Chart.js or Highcharts Java wrappers to integrate it in web applications built with other java web frameworks.
+Wicked Charts is a Java wrapper of the [Chart.js](http://www.chartjs.org) and [Highcharts](http://www.highcharts.com) JavaScript libraries. The Chart.js and Highcharts libraries provide eye-pleasing charts using HTML5 (see http://www.highcharts.com/demo and http://www.chartjs.org/samples/latest/). With Wicked Charts, you can configure a chart in Java and display it in any web application based on Apache Wicket* or JSF. Or you can use the Chart.js or Highcharts Java wrappers to integrate it in web applications built with other java web frameworks.
 
 *Support for Chart.js is only available in Apache Wicket 7.x
 
