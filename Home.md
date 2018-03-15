@@ -7,7 +7,6 @@ Beautiful and interactive JavaScript charts for Java-based web applications.
  * Browse the [Javadoc](http://adessoAG.github.io/wicked-charts/apidocs)
  * Download and run the [Showcase](https://github.com/adessoAG/wicked-charts/wiki/Developer-Info:-Starting-the-Showcase-Application) application for your web framework
  * Check out the [FAQ](https://github.com/adessoAG/wicked-charts/wiki/FAQ)
- * [Subscribe](http://wicked-charts.2319560.n4.nabble.com/template/NamlServlet.jtp?macro=subscribe&node=1) to the [Mailing List](http://wicked-charts.2319560.n4.nabble.com/)
 
 [![Build Status](https://travis-ci.org/thombergs/wicked-charts.png?branch=master)](https://travis-ci.org/thombergs/wicked-charts)
 
