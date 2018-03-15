@@ -1,42 +1,42 @@
 # wicked-charts 3.0.0 (2018-02-15)
-*issue 128: chart.js - enum Position
-*issue 126: Complete & Verify model
-*issue 125: Font Styling
-*issue 124: Publish to local maven repository
-*issue 123: Hex-Colors
-*issue 121: chart.js - tests for chart options
-*issue 120: removed pom.xml's
-*issue 117: Different HTML markup for different charts
-*issue 116: Better inclusion of css and js files
-*issue 114: TimeLine Combo Chart
-*issue 112: Replace "GoogleCode" with "Github" in showcases
-*issue 109: Data Labelling
-*issue 108: Progress Bar
-*issue 106: Scale Options - Non Numeric Y Axis
-*issue 105: Point Style
-*issue 104: Radar Chart
-*issue 103: AreaCharts - Boundaries(Line)
-*issue 102: Line Charts - Stepped
-*issue 100: chart.js - Dataset - data needs new Datatype
-*issue 99: chart.js - Bubble Chart
-*issue 98: chart.js - logarithmic charts
-*issue 97: chart.js - point styles
-*issue 95: chart.js Bar Chart - Multiple Axis
-*issue 94: chart.js line chart - Multiple Axis
-*issue 90: chart.js stacked bar chart
-*issue 89: chart.js legend positioning
-*issue 88: chart.js combo line and bar chart
-*issue 86: chart.js time scale line chart
-*issue 85: chart.js basic line chart
-*issue 84: chart.js Vertical Bar Chart
-*issue 83: extend wicked-charts-showcase-wicket7 with a page for chart.js
-*issue 82: set up chartjs-wrapper
-*issue 77: Change options object and update JSD Chart (thanks to Klenkes1900 for the contribution)
-*issue 74: How to use wicket-charts with Spring MVC (thanks to winterspan for the contribution)
-*issue 72: Add support for the "category" axis type (thanks to sgologuzov for the contribution)
-*issue 71: client side export: offline mode (thanks to dermitdemwolftanzt for the contribution)
-*issue 70: PR to Maven Central (thanks to frankreno for the contribution)
-*issue 68: Chart/ Chart is doubled (thanks to ml007r for the contribution)
+* issue 128: chart.js - enum Position
+* issue 126: Complete & Verify model
+* issue 125: Font Styling
+* issue 124: Publish to local maven repository
+* issue 123: Hex-Colors
+* issue 121: chart.js - tests for chart options
+* issue 120: removed pom.xml's
+* issue 117: Different HTML markup for different charts
+* issue 116: Better inclusion of css and js files
+* issue 114: TimeLine Combo Chart
+* issue 112: Replace "GoogleCode" with "Github" in showcases
+* issue 109: Data Labelling
+* issue 108: Progress Bar
+* issue 106: Scale Options - Non Numeric Y Axis
+* issue 105: Point Style
+* issue 104: Radar Chart
+* issue 103: AreaCharts - Boundaries(Line)
+* issue 102: Line Charts - Stepped
+* issue 100: chart.js - Dataset - data needs new Datatype
+* issue 99: chart.js - Bubble Chart
+* issue 98: chart.js - logarithmic charts
+* issue 97: chart.js - point styles
+* issue 95: chart.js Bar Chart - Multiple Axis
+* issue 94: chart.js line chart - Multiple Axis
+* issue 90: chart.js stacked bar chart
+* issue 89: chart.js legend positioning
+* issue 88: chart.js combo line and bar chart
+* issue 86: chart.js time scale line chart
+* issue 85: chart.js basic line chart
+* issue 84: chart.js Vertical Bar Chart
+* issue 83: extend wicked-charts-showcase-wicket7 with a page for chart.js
+* issue 82: set up chartjs-wrapper
+* issue 77: Change options object and update JSD Chart (thanks to Klenkes1900 for the contribution)
+* issue 74: How to use wicket-charts with Spring MVC (thanks to winterspan for the contribution)
+* issue 72: Add support for the "category" axis type (thanks to sgologuzov for the contribution)
+* issue 71: client side export: offline mode (thanks to dermitdemwolftanzt for the contribution)
+* issue 70: PR to Maven Central (thanks to frankreno for the contribution)
+* issue 68: Chart/ Chart is doubled (thanks to ml007r for the contribution)
 
 # wicked-charts 2.0.1 (2016-08-09)
 * issue 67: updated dependency to jackson library to version 2.8.1
