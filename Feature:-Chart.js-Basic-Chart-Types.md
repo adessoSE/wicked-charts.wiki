@@ -7,12 +7,15 @@ Chart.js and thus Wicked Charts support a range of different charts.
 For an example of how to create a basic chart with Wicket and JSF please consult the [Getting Started](Getting Started) page.
 
 The basic chart types are:
-* area charts
-* column charts
-* bar charts
-* line charts
-* pie charts
-* scatter charts
+
+Line
+Bar
+Horizontal Bar
+Pie
+Radar
+Scatter
+Doughnut
+Polar Area
 
 # Adding a Chart in Wicket
 
