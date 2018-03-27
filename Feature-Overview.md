@@ -22,5 +22,5 @@ Follow these links to get a description of the features Wicked Charts provides. 
 Follow these links to get a description of the features Wicked Charts provides. You can also check out the showcase to get a first-hand impression of how the charts look like.
 
 * [[Advanced Chart Types|Feature: Advanced Chart Types]]
-* [[Basic Chart Types|Feature: Basic Chart Types]]
+* [[Basic Chart Types|Chart.js Feature: Basic Chart Types]]
 
