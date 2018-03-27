@@ -8,14 +8,14 @@ For an example of how to create a basic chart with Wicket and JSF please consult
 
 The basic chart types are:
 
-Line
-Bar
-Horizontal Bar
-Pie
-Radar
-Scatter
-Doughnut
-Polar Area
+* Line
+* Bar
+* Horizontal Bar
+* Pie
+* Radar
+* Scatter
+* Doughnut
+* Polar Area
 
 # Adding a Chart in Wicket
 
