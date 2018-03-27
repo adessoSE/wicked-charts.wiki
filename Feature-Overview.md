@@ -1,3 +1,10 @@
+## Chart.js
+
+Follow these links to get a description of the features Wicked Charts provides. You can also check out the showcase to get a first-hand impression of how the charts look like.
+
+* [[Advanced Chart Types|Feature: Advanced Chart Types]]
+* [[Basic Chart Types|Chart.js Feature: Basic Chart Types]]
+
 ## Highcharts
 
 Follow these links to get a description of the features Wicked Charts provides. You can also check out the showcase to get a first-hand impression of how the charts look like.
@@ -16,11 +23,3 @@ Follow these links to get a description of the features Wicked Charts provides. 
 * [[Responding to Zoom Events via AJAX|Highcharts Feature: Responding to Zoom Events via AJAX]]
 * [[Themes|Highcharts Feature: Themes]]
 * [[Using HTTPS|Highcharts Feature: Using HTTPS]]
-
-## Chart.js
-
-Follow these links to get a description of the features Wicked Charts provides. You can also check out the showcase to get a first-hand impression of how the charts look like.
-
-* [[Advanced Chart Types|Feature: Advanced Chart Types]]
-* [[Basic Chart Types|Chart.js Feature: Basic Chart Types]]
-
