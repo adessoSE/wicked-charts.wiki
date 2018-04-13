@@ -14,7 +14,7 @@ In the showcase folder you will find a couple example applications. This is how 
 
 # wicked-charts-wicket7
 1. Clone this Git repository.
-2. Run ```gradle build publishToMavenLocal``` in the root directory of the project.
+2. Run ```gradle build``` in the root directory of the project.
 3. Run ```gradle build wicked-charts-showcase-wicket7:bootRun``` inside the showcase directory.
 4. Go to localhost:8080
 
