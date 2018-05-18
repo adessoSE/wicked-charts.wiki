@@ -42,11 +42,11 @@ Wicket 7.x
 ---------
 ```html
 repositories {
-  maven { url 'https://oss.jfrog.org/artifactory/oss-snapshot-local' } 
+    jcenter()
 }
 
 dependencies {
-  compile 'de.adesso.wicked-charts:wicked-charts-wicket7:3.0.0-SNAPSHOT'
+  compile 'de.adesso.wicked-charts:wicked-charts-wicket7:3.0.0'
 }
 ```
 
@@ -54,11 +54,11 @@ Wicket 6.x
 ---------
 ```html
 repositories {
-  maven { url 'https://oss.jfrog.org/artifactory/oss-snapshot-local' } 
+    jcenter()
 }
 
 dependencies {
-  compile 'de.adesso.wicked-charts:wicked-charts-wicket6:3.0.0-SNAPSHOT'
+  compile 'de.adesso.wicked-charts:wicked-charts-wicket6:3.0.0'
 }
 ```
 
@@ -66,11 +66,11 @@ Wicket 1.5.x
 ---------
 ```html
 repositories {
-  maven { url 'https://oss.jfrog.org/artifactory/oss-snapshot-local' } 
+    jcenter()
 }
 
 dependencies {
-  compile 'de.adesso.wicked-charts:wicked-charts-wicket15:3.0.0-SNAPSHOT'
+  compile 'de.adesso.wicked-charts:wicked-charts-wicket15:3.0.0'
 }
 ```
 
@@ -78,11 +78,11 @@ Wicket 1.4.x
 ---------
 ```html
 repositories {
-  maven { url 'https://oss.jfrog.org/artifactory/oss-snapshot-local' } 
+    jcenter()
 }
 
 dependencies {
-  compile 'de.adesso.wicked-charts:wicked-charts-wicket14:3.0.0-SNAPSHOT'
+  compile 'de.adesso.wicked-charts:wicked-charts-wicket14:3.0.0'
 }
 ```
 
@@ -90,11 +90,11 @@ JSF 2.1
 ---------
 ```html
 repositories {
-  maven { url 'https://oss.jfrog.org/artifactory/oss-snapshot-local' } 
+    jcenter()
 }
 
 dependencies {
-  compile 'de.adesso.wicked-charts:wicked-charts-jsf21:3.0.0-SNAPSHOT'
+  compile 'de.adesso.wicked-charts:wicked-charts-jsf21:3.0.0'
 }
 ```
 
@@ -103,11 +103,11 @@ Java Wrappers
 If you want to use the Java abstraction and JSON serializer of the Chart.js or Highcharts options (for example to add them to an application built with a different web framework than Wicket ot JSF), add the following dependencies:
 ```html
 repositories {
-  maven { url 'https://oss.jfrog.org/artifactory/oss-snapshot-local' } 
+    jcenter()
 }
 
 dependencies {
-  compile 'de.adesso.wicked-charts:chartjs-wrapper:3.0.0-SNAPSHOT'
-  compile 'de.adesso.wicked-charts:highcharts-wrapper:3.0.0-SNAPSHOT'
+  compile 'de.adesso.wicked-charts:chartjs-wrapper:3.0.0'
+  compile 'de.adesso.wicked-charts:highcharts-wrapper:3.0.0'
 }
 ```
