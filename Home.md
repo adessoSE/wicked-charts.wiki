@@ -5,7 +5,7 @@ Beautiful and interactive JavaScript charts for Java-based web applications.
  * Check out the [Changelog](https://github.com/adessoAG/wicked-charts/wiki/Changelog)
  * Check out the [Feature Overview](https://github.com/adessoAG/wicked-charts/wiki/Feature-Overview) with coding examples
  * Browse the [Javadoc](http://adessoAG.github.io/wicked-charts/apidocs)
- * Browser the Wicket 8 [Showcase](https://wicked-charts-showcase.appspot.com/chartjs/lineBasic) Application or 
+ * Browse the Wicket 8 [Showcase](https://wicked-charts-showcase.appspot.com/chartjs/lineBasic) Application or 
     download and run the [Showcase](https://github.com/adessoAG/wicked-charts/wiki/Developer-Info:-Starting-the-Showcase-Application) application for other Wicket versions
  * Check out the [FAQ](https://github.com/adessoAG/wicked-charts/wiki/FAQ)
 
