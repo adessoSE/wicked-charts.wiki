@@ -1,7 +1,3 @@
-Supported by: 
-  [wicked-charts-wicket7](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicked-charts-wicket7%22)
-***
-
 Chart.js and thus Wicked Charts also support advanced chart features.
 
 The advanced chart types are:
