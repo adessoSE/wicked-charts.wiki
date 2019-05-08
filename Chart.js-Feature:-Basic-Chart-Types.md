@@ -21,12 +21,16 @@ The basic chart types are:
 
 ```html
 <!-- HTML code -->
-<div wicket:id="chart"/>
+<div>
+    <canvas wicket:id="chart"></canvas>
+</div>
 ```
 
 ```java
-Options options = new Options();
-options.setType(ChartType.LINE)
-options.setTitle(new Title("My Chart"));
-add(new Chart("chart", options));
+// Java code
+ChartConfiguration chart = new ChartConfiguration();
+chart.setType(ChartType.LINE);
+chart.setOptions(new Options().setTitle(new Title().setText("My Chart")));
+chart.setData(new Data().setDatasets(Arrays.asList(new Dataset().setData(IntegerValue.of(1,2,3,4)))));
+add(new Chart("chart", chart));
 ```
