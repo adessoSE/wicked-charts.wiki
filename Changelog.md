@@ -1,3 +1,19 @@
+# wicked-charts 3.2.1 (2019-05-08)
+* Compatability with Java 6/7
+
+# wicked-charts 3.2.0 (2019-05-05)
+
+* ChartConfiguration implements Serializable
+* Updated Wicket versions
+* Fixed minor issue with jar packaging
+* minSize and maxSize now part of PlotOptions
+* CSV now part of exporting options
+
+# wicked-charts 3.1.0 (2018-07-15)
+
+* added support for Chart.js in Wicket 1.4, Wicket 1.5 and Wicket 6.
+* added support for Wicket 8.
+
 # wicked-charts 3.0.0 (2018-02-15)
 * issue 128: chart.js - enum Position
 * issue 126: Complete & Verify model
