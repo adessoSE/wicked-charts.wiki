@@ -1,5 +1,14 @@
-Supported by: 
-  [wicked-charts-wicket7](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wicked-charts-wicket7%22)
+Supported by:
+
+  wicked-charts-wicket8
+
+  wicked-charts-wicket7
+
+  wicked-charts-wicket6
+
+  wicked-charts-wicket15
+
+  wicked-charts-wicket14
 ***
 
 Chart.js and thus Wicked Charts support a range of different charts.
