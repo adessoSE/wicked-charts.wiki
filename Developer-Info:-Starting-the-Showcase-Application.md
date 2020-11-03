@@ -9,6 +9,6 @@ In the showcase folder you will find a showcase application for each Wicket vers
 # wicked-charts-wicket14 - wicked-charts-wicket8
 1. Clone this Git repository.
 2. Run `gralew build` in the root directory of the project.
-3. Run ```gradle build wicked-charts-showcase-wicket7:bootRun``` inside the showcase directory
+3. Run ```gradlew build wicked-charts-showcase-wicket7:bootRun``` inside the showcase directory
 (change wicket7 to wicket14, wicket15, wicket6 or wicket8 for the different versions).
 4. Go to localhost:8080
